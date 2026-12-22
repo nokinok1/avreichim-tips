@@ -136,6 +136,10 @@
      "url": "https://www.kolzchut.org.il/he/%D7%91%D7%97%D7%99%D7%A8%D7%AA_%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%22%D7%94%D7%9C%D7%9B%D7%94%22_%28%D7%9E%D7%A1%D7%9C%D7%95%D7%9C_%D7%97%D7%99%D7%A1%D7%9B%D7%95%D7%9F_%D7%91%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%94%D7%9C%D7%9B%D7%AA%D7%99%29_%D7%91%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%22%D7%97%D7%99%D7%A1%D7%9B%D7%95%D7%9F_%D7%9C%D7%9B%D7%9C_%D7%99%D7%9C%D7%93%22"
     },
     {
+     "text": "מחשבון: חיסכון לכל ילד",
+     "url": "https://noamk-finance.co.il/tools#child"
+    },
+    {
      "text": "מחשבון: ריבית דריבית",
      "url": "https://noamk-finance.co.il/tools#calc"
     },
@@ -195,6 +199,10 @@
      "url": "https://www.gov.il/he/service/submitting-an-online-claim-for-job-grant"
     },
     {
+     "text": "בדיקה מהירה: האם מגיע לי החזר מס",
+     "url": "https://noamk-finance.co.il/tools#refund"
+    },
+    {
      "text": "מחשבון: מינוס וחובות",
      "url": "https://noamk-finance.co.il/tools#debt"
     }
@@ -233,8 +241,8 @@
      "url": "https://www.gov.il/he/service/submitting-an-online-claim-for-job-grant"
     },
     {
-     "text": "סימולטור: האם מגיע לי החזר מס כשכיר - רשות המסים",
-     "url": "https://www.gov.il/he/service/simulator-employee"
+     "text": "בדיקה מהירה: האם מגיע לי החזר מס",
+     "url": "https://noamk-finance.co.il/tools#refund"
     },
     {
      "text": "הגשת בקשה להחזר מס, עד 6 שנים אחורה (טופס 135) - רשות המסים",
@@ -932,8 +940,8 @@
      "url": "https://gemelnet.cma.gov.il"
     },
     {
-     "text": "סימולטור: האם מגיע לי החזר מס כשכיר - רשות המסים",
-     "url": "https://www.gov.il/he/service/simulator-employee"
+     "text": "בדיקה מהירה: האם מגיע לי החזר מס",
+     "url": "https://noamk-finance.co.il/tools#refund"
     },
     {
      "text": "מחשבון: קרן השתלמות",
@@ -1481,6 +1489,10 @@
     {
      "text": "גמל נט: השוואת תשואות ודמי ניהול - רשות שוק ההון",
      "url": "https://gemelnet.cma.gov.il"
+    },
+    {
+     "text": "מחשבון: חיסכון לכל ילד",
+     "url": "https://noamk-finance.co.il/tools#child"
     },
     {
      "text": "מחשבון: גמל להשקעה",
