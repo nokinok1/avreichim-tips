@@ -250,7 +250,8 @@
    ],
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
-   "image": null,
+   "image": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-00.jpg",
+   "imageSmall": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-00-small.jpg",
    "imageAlt": "אבא מניח יד על כתף בנו ומפנה אותו ממסך של גרפים אל עץ ירוק בעציץ שכתוב עליו סבלנות",
    "date": "2026-12-28"
   },
@@ -292,7 +293,8 @@
    ],
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
-   "image": null,
+   "image": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-01.jpg",
+   "imageSmall": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-01-small.jpg",
    "imageAlt": "במכולת, הבן הקטן מחזיק מטבע שהתכווץ מול לחם וחלב שמחירם 13.30 שקלים, ואבא כורע לידו ומסביר",
    "date": "2026-12-28"
   },
@@ -337,7 +339,8 @@
    ],
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
-   "image": null,
+   "image": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-02.jpg",
+   "imageSmall": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-02-small.jpg",
    "imageAlt": "אבא ובנו באולם גדול שכתוב בו בורסה, מוקפים בעסקים, והבן מחזיק תעודת שותף",
    "date": "2026-12-28"
   },
@@ -407,7 +410,8 @@
    ],
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "10% בשנה הוא ממוצע עבר בדולרים, לפני מס, דמי ניהול ואינפלציה. זו אינה תשואה מובטחת.",
-   "image": null,
+   "image": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-03.jpg",
+   "imageSmall": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-03-small.jpg",
    "imageAlt": "אבא עם שעון כיס מראה לבנו שביל בשדה חיטה: אלומה אחת, עגלה מלאה ואסם מלא, בגיל 13, 48 ו-58",
    "date": "2026-12-28"
   },
@@ -457,7 +461,8 @@
    ],
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
-   "image": null,
+   "image": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-04.jpg",
+   "imageSmall": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-04-small.jpg",
    "imageAlt": "הבן הקטן שופך מטבעות לדלי השקעות שיש בו חור, ואבא כורע ומחזיק פקק שכתוב עליו סגירת המינוס",
    "date": "2026-12-28"
   },
@@ -514,7 +519,8 @@
    ],
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
-   "image": null,
+   "image": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-05.jpg",
+   "imageSmall": "https://raw.githubusercontent.com/nokinok1/avreichim-tips/main/images/shuk-hahon-05-small.jpg",
    "imageAlt": "בלב סערה אבא ובנו בסירה יציבה עם מכל שכתוב עליו קרן חירום, וברקע סירה ריקה מאבדת מטבעות",
    "date": "2026-12-28"
   },
@@ -563,6 +569,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מוביל את בנו החושש על גשר תלוי שמתנדנד מעל עמק ירוק אל הצד השני המואר",
    "date": "2026-12-28"
   },
@@ -612,6 +619,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מראה לבנו שלוש ערוגות לפי מספר שנים, והבן מחזיק עציץ בודד עם פרח נבול",
    "date": "2026-12-28"
   },
@@ -654,6 +662,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "ברציף רכבת אבא עוצר את בנו לפני שירוץ אל רכבת נוצצת שפולטת שטרות מהארובה",
    "date": "2026-12-28"
   },
@@ -699,6 +708,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בשדה קצור הבן הקטן מחפש מחט עם זכוכית מגדלת, ואבא עומד ליד עגלה עם ערימת שחת שלמה",
    "date": "2026-12-28"
   },
@@ -744,6 +754,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הגדול נושא סל עמוס מדי בביצי זהב, ואבא והבן הקטן מחלקים ביצים לשלושה סלים נוספים",
    "date": "2026-12-28"
   },
@@ -805,6 +816,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מושיט יד לתיבת אוצר נוצצת שבתוכה כוורת, ואבא עוצר אותו ובודק בזכוכית מגדלת",
    "date": "2026-12-28"
   },
@@ -842,6 +854,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מתקין קפיצים בעגלת עץ של הבן הגדול לפני דרך משובשת, והבן הקטן מגיש לו קפיץ נוסף",
    "date": "2026-12-28"
   },
@@ -883,6 +896,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מצביע לבנו על היסודות הסדוקים של צריף עם שלט 15%, מול בניין אבן יציב של 4%",
    "date": "2026-12-28"
   },
@@ -919,6 +933,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחזיק תעודה אחת עם תאריך פדיון, ואבא דוחף סל מלא תעודות ליד שער פתוח",
    "date": "2026-12-28"
   },
@@ -960,6 +975,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ושני בניו פותחים קופסת עץ עם שלוש חוגות: מי, איזו הצמדה וכמה זמן",
    "date": "2026-12-28"
   },
@@ -1010,6 +1026,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בכיכר העיר אבא מסובב ברז פליז ענק שזורמים ממנו מטבעות, והבן הקטן מחזיק דלי",
    "date": "2026-12-28"
   },
@@ -1047,6 +1064,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הקטן מכניס מכונית מטבעות מחלידה מהגשם אל חניון מואר שכתוב עליו קרן כספית, ואבא פותח לו את הדלת",
    "date": "2026-12-28"
   },
@@ -1087,6 +1105,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחזיק שתיל שנעקר שוב ושוב, ואבא עומד ליד עץ ענק שלא נגעו בו, ותינוק יושב בצל",
    "date": "2026-12-28"
   },
@@ -1123,6 +1142,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הקטן מאוכזב מאבטיח לא מתוק, ואבא מביא קערה מלאה פירות אחרים",
    "date": "2026-12-28"
   },
@@ -1163,6 +1183,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ובנו ליד מדרגות עם ארבע צנצנות גולות, וחלק הירוק גדל לפי מספר השנים",
    "date": "2026-12-28"
   },
@@ -1203,6 +1224,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מטה בעזרת סכר עץ את המים החדשים אל בריכת אבן, והצמחים הגבוהים נשארים במקומם",
    "date": "2026-12-28"
   },
@@ -1239,6 +1261,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בתחילת שביל הרים הבן כורע תחת תרמיל ענק, ואבא מציע לו תרמיל שמתאים לו",
    "date": "2026-12-28"
   },
@@ -1289,6 +1312,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בלול, תרנגולת זהב יושבת על ביצי זהב, ואבא מראה לבנו הקטן את תלוש השכר",
    "date": "2026-12-28"
   },
@@ -1334,6 +1358,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בחצר שני לולים, אחד לשכיר ואחד לעצמאי, ובכל אחד תרנגולת זהב. אבא מראה באצבעותיו שתיים",
    "date": "2026-12-28"
   },
@@ -1380,6 +1405,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בזמן שיפוץ הבית הבן רוצה למכור את תרנגולת הזהב, ואבא מגיש לו במקומה צנצנת מטבעות",
    "date": "2026-12-28"
   },
@@ -1429,6 +1455,7 @@
    "sourcesChecked": "2026-12-22",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ליד ההגה ובנו לצידו בתחילת כביש פתוח של 0.42%, ובצד כביש עם מחסום של 0.92%",
    "date": "2026-12-28"
   },
@@ -1465,6 +1492,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הקטן יושב ליד הגה גדול ורגליו אינן מגיעות לדוושות, ואבא מחזיק לוח עם רשימת תנאים",
    "date": "2026-12-28"
   },
@@ -1535,6 +1563,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן פותח במפתח קטן דלת כספת ענקית של קרן השתלמות, ואבא מעודד אותו מאחור",
    "date": "2026-12-28"
   },
@@ -1625,6 +1654,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא חותם קבלה ליד שולחן מסודר, והבן מחזיק קלסר דק מול הר של קלסרים ישנים",
    "date": "2026-12-28"
   },
@@ -1683,6 +1713,7 @@
    "sourcesChecked": "2026-12-22",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "ליד מדורה אבא עוצר את בנו מלזרוק קופסה של 90,000 שקלים, ומאחוריהם עץ זהב ענק",
    "date": "2026-12-28"
   },
@@ -1736,6 +1767,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ובנו מעיינים במפה ליד צומת עם שלושה חצים: אחרי 6 שנים, אחרי 12 שנה וחצי שבתון",
    "date": "2026-12-28"
   },
@@ -1794,6 +1826,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא נח בגינה עם ספר פתוח, ולידו צנצנת שלמה שצומח ממנה צמח, והבן הקטן תולה שלט על השער",
    "date": "2026-12-28"
   },
@@ -1843,6 +1876,7 @@
    "sourcesChecked": "2026-12-22",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "שני הבנים במירוץ עגלות, העגלה הכחולה עוקפת את האדומה ליד שלט שנה 17, ואבא מניף דגל",
    "date": "2026-12-28"
   },
@@ -1896,6 +1930,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בחנות חייט הבן לובש חליפה מוכנה עם שרוולים ארוכים מדי, ואבא מודד אותה בסרט מידה",
    "date": "2026-12-28"
   },
@@ -1937,6 +1972,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "על מאזני נחושת חליפה מוכנה עם שק דמי ניהול כבד מול בד תפור לפי מידה, ואבא מסביר לשני בניו",
    "date": "2026-12-28"
   },
@@ -1987,6 +2023,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הקטן מחבק ארגז תפוחים, ואבא מראה לו את עץ התפוחים הגדול שממנו הגיע",
    "date": "2026-12-28"
   },
@@ -2032,6 +2069,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "במסדרון בנק שני מחסומים בולעים מטבעות מהשק של הבן, ואבא פותח לו דלת צדדית לבית השקעות",
    "date": "2026-12-28"
   },
@@ -2089,6 +2127,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "מול שורה של דלתות דומות אבא מראה לבנו מנגנון נחושת שמפיל מטבע לצנצנת בכל חודש",
    "date": "2026-12-28"
   },
@@ -2134,6 +2173,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מרים וילון של דוכן המרה שכתוב עליו בלי עמלה, ומגלה מכונה שמקלפת מטבעות",
    "date": "2026-12-28"
   },
@@ -2175,6 +2215,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מאיר בפנס על שלטים קטנים בשער בצורת טלפון: המרה בכניסה והמרה ביציאה",
    "date": "2026-12-28"
   },
@@ -2224,6 +2265,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מבולבל בתא טייס מלא כפתורים, ואבא מצביע על אופניים פשוטים שעומדים בחוץ",
    "date": "2026-12-28"
   },
@@ -2260,6 +2302,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ובנו נושאים יחד עץ בעציץ מבניין הבנק אל בית ההשקעות, ועל העציץ תווית של 5 שקלים",
    "date": "2026-12-28"
   },
@@ -2296,6 +2339,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן עוקף באופניים קלים עגלה מפוארת שגוררת שלוש משקולות, ואבא רץ לידו",
    "date": "2026-12-28"
   },
@@ -2344,6 +2388,7 @@
    "sourcesChecked": "2026-12-22",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "ברציף רכבת הבן הקטן משווה שני כרטיסים לשתי רכבות שנוסעות לאותו יעד, ואבא מראה לו את המסילה",
    "date": "2026-12-28"
   },
@@ -2380,6 +2425,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "במאפייה שני בצקים: קטן שכתוב עליו מחלקת וגדול שתופח שכתוב עליו צוברת, ואבא מסביר לבנו הקטן",
    "date": "2026-12-28"
   },
@@ -2425,6 +2471,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "טיפה קטנה נופלת מכד שכתוב עליו 0.5%, ומתחתיו הצטברה בריכת מטבעות של 116,000 שקלים",
    "date": "2026-12-28"
   },
@@ -2473,6 +2520,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "שלוש מזוודות זהות עם דרכונים שונים: אירית, ישראלית ואמריקאית, ועל האמריקאית מנעול של מס עיזבון",
    "date": "2026-12-28"
   },
@@ -2514,6 +2562,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "על שולחן ארגז מלא דגמי מפעלים שכתוב עליו פיזית, ומולו חוזה עם חותם שכתוב עליו סינתטית",
    "date": "2026-12-28"
   },
@@ -2558,6 +2607,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "שתי כניסות לאותו גן, אחת עם מדרגה גבוהה של 2,500 שקלים ואחת נמוכה של 50 שקלים, והבן הקטן נכנס בנמוכה",
    "date": "2026-12-28"
   },
@@ -2598,6 +2648,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחבק מתנה נוצצת של 0%, ואבא מגלה בזכוכית מגדלת פתק קטן: עד 1 בינואר",
    "date": "2026-12-28"
   },
@@ -2642,6 +2693,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן עם שטר של 200 שקלים מול מחסן שמוכר רק ארגזים, ואבא קורא לו אל מכולת שמוכרת בכל סכום",
    "date": "2026-12-28"
   },
@@ -2678,6 +2730,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מטפס במדרגות שכתוב עליהן המדד עולה, על במה ששוקעת שכתוב עליה הדולר יורד",
    "date": "2026-12-28"
   },
@@ -2719,6 +2772,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "שני הבנים על נדנדה שכתוב עליה דולר ושקל, ואבא עומד בתחילת גרם מדרגות שכתוב עליו המדד",
    "date": "2026-12-28"
   },
@@ -2768,6 +2822,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בפינת בית המדרש אבא מחזיק שני שטרות, מלווה ושותף, ובנו יושב מולו ליד גמרא פתוחה",
    "date": "2026-12-28"
   },
@@ -2816,6 +2871,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחזיק חתיכת פאזל קטנה שכתוב עליה מניה מול דגם של מפעל, ואבא מצביע על שורה בספר פתוח",
    "date": "2026-12-28"
   },
@@ -2857,6 +2913,7 @@
    "sourcesChecked": "2026-12-21",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "במכולת אבא ובנו בודקים צנצנת מטבעות: חותם בהשגחה ומדבקה של העלות האמיתית",
    "date": "2026-12-28"
   },
@@ -2915,6 +2972,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "שאר נתוני הקרנות הישראליות נלקחו מהדוחות שלהן במאי\"ה, נובמבר 2026. הנתונים משתנים, ולכן בודקים לפני קנייה.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ושני בניו בונים יסוד משלוש אבנים: ארה\"ב, טכנולוגיה וישראל",
    "date": "2026-12-28"
   },
@@ -2968,6 +3026,7 @@
    "sourcesChecked": "2026-12-19",
    "sourcesNote": "שאר נתוני הקרנות הישראליות נלקחו מהדוחות שלהן במאי\"ה, נובמבר 2026.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ובניו משלימים על השטיח פאזל עץ עגול משלושה חלקים: 55%, 35% ו-10%",
    "date": "2026-12-28"
   },
@@ -3000,6 +3059,7 @@
    "sourcesChecked": "2026-12-19",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בנמל המעבורת כבר יצאה, ואבא מראה לבנו המאוכזב לוח שכתוב עליו: ההפלגה הבאה מחר",
    "date": "2026-12-28"
   },
@@ -3045,6 +3105,7 @@
    "sourcesChecked": "2026-12-22",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בשוק אבא נותן לבנו פתק שכתוב עליו עד 8 שקלים, מול שלושה דוכני עגבניות במחירים שונים",
    "date": "2026-12-28"
   },
@@ -3130,6 +3191,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "חישוב הדוגמה: 8 חודשים כפול 1,109 ₪ הם 8,874 ₪ שירדו מהמשכורת, פחות מס של 4,489 ₪ על 96,000 ₪ בשנה. ההחזר: 4,385 ₪, ועם הצמדה וריבית עד 24.12.2026: 6,496 ₪.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן פותח תא עץ ישן של לפני 6 שנים ומוצא בו מטבעות, ואבא עומד לידו עם צרור מפתחות",
    "date": "2026-12-28"
   },
@@ -3207,6 +3269,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "הסכומים בדוגמה חושבו במחשבון מענק העבודה של נעם קלזן לשנת 2025. החישוב נבדק מול הסימולטור של רשות המסים.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מרים את הבן הקטן כדי שיצלצל בפעמון שעל הדלפק, ומאחורי החלון מחכה שק שכתוב עליו מענק עבודה",
    "date": "2026-12-28"
   },
@@ -3247,6 +3310,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מנסה ללמוד, ועפיפון שכתוב עליו מתי למכור מושך את ידו. אבא יושב מולו רגוע ליד תיבה שכתוב עליה מדד רחב",
    "date": "2026-12-28"
   },
@@ -3287,6 +3351,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מוריד מהמדף צנצנת זרעים ונותן אותה לבנו ליד ערוגה חדשה, ושתי צנצנות נשארות על המדף",
    "date": "2026-12-28"
   },
@@ -3323,6 +3388,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בבוקר חורף הבן הקטן מנסה לתפוס את האד שיוצא מפיו, ואבא מראה לו מחברת שכתוב בה: לשם מה?",
    "date": "2026-12-28"
   },
@@ -3367,6 +3433,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן יושב על פסגה שכתוב עליה שיא, ואבא מראה לו מאחוריה הרים גבוהים יותר ושביל שכתוב עליו עוד שיא",
    "date": "2026-12-28"
   },
@@ -3411,6 +3478,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הקטן כותב בנוצה על דף חדש, ואבא מחזיק לידו דף ישן ומחוק שהכתב עליו דהוי",
    "date": "2026-12-28"
   },
@@ -3459,6 +3527,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן עומד בשולי השדה ומסתכל בעננים, ואבא כבר זורע משק שכתוב עליו הוראת קבע",
    "date": "2026-12-28"
   },
@@ -3495,6 +3564,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מניח את הטלפון בסל שבכניסה לסוכה ונכנס אל שני בניו שמחכים לו ליד השולחן",
    "date": "2026-12-28"
   },
@@ -3535,6 +3605,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הגדול מחבק תיבה נעולה שכתוב עליה לשמור, ואבא מזמין אותו לשולחן שעל המפה שלו כתוב לשמוח",
    "date": "2026-12-28"
   },
@@ -3579,6 +3650,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחפש זהב במגירות ריקות של ארון ענק, ואבא מציע לקחת את כל הארון על הגלגלים",
    "date": "2026-12-28"
   },
@@ -3620,6 +3692,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "נתוני הקרנות מנובמבר 2026.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "במוסך הבן מחזיק צנצנת דולרים מול דלפק שכתוב עליו משלמים בשקלים, ואבא מניח צנצנת מטבעות שכתוב עליה קרן חירום",
    "date": "2026-12-28"
   },
@@ -3664,6 +3737,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מכסה את האוזניים ומחכה לפיצוץ של מטבע קרח ענק שכתוב עליו דולר, ואבא מראה לו שהוא רק נמס לאט",
    "date": "2026-12-28"
   },
@@ -3709,6 +3783,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ושני בניו אורזים בשורה שמונה חבילות לצדקה: קרובים, עניי עירך וגם לשמונה",
    "date": "2026-12-28"
   },
@@ -3762,6 +3837,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מסתכל על קופת צדקה מעץ זית שאור יוצא ממנה וכתוב עליה נשאר שלי, ולידה מגש מטבעות שכתוב עליו חשבונות",
    "date": "2026-12-28"
   },
@@ -3823,6 +3899,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "על מזח הבן גאה בדג קטן ובדלי שכתוב עליו 5 שקלים, ואבא מושך רשת עם דג ענק שכתוב עליה דמי ניהול",
    "date": "2026-12-28"
   },
@@ -3869,6 +3946,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "ההחזר חושב בלוח שפיצר ל-180 חודשים.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מנסה להוציא אבן שכתוב עליה פנסיה מיסוד הבית של ההורים, ואבא מראה לו ערימת לבנים שכתוב עליה גמ״ח",
    "date": "2026-12-28"
   },
@@ -3906,6 +3984,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "נתוני הרכב הם מבדיקה של נעם קלזן, ונכונים למועד הבדיקה.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בסופר הבן מתלהב ממכונית עם סרט אדום ושלט מציאה, ואבא מגלה בזכוכית מגדלת מדבקה קטנה: מחיר רגיל",
    "date": "2026-12-28"
   },
@@ -3938,6 +4017,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "כדור שלג ענק שהתחיל מראש הגבעה מול כדור בינוני שהבן הגדול דוחף מאמצע הדרך, ואבא מצביע על המסלול",
    "date": "2026-12-28"
   },
@@ -3991,6 +4071,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחזיק שפופרת של טלפון ישן, ואבא מצביע בדוח על שתי שורות מסומנות: מההפקדה ומהצבירה",
    "date": "2026-12-28"
   },
@@ -4036,6 +4117,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בעליית הגג אבא מנקה אבק מתיבה שכתוב עליה קרן השתלמות, והבן מאיר על שתי תוויות: באיזה מסלול וכמה זה עולה",
    "date": "2026-12-28"
   },
@@ -4077,6 +4159,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "ההנחות של המחשבון לא אושרו מול שומה של רשות המסים.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הקטן מושיט יד לתפוז ירוק שכתוב עליו עוד לא, ואבא מראה לו תפוז בשל שכתוב עליו עד 31.12",
    "date": "2026-12-28"
   },
@@ -4117,6 +4200,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן יושב עם מטרייה ומעיל גשם ביום שמש ומחכה שהענן האחרון ילך, וצמחים כבר גדלו על הספסל. אבא מושיט לו יד",
    "date": "2026-12-28"
   },
@@ -4175,6 +4259,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא מודד את גובה התינוק על המשקוף, שני הבנים לידו, ועל המדף שתי צנצנות: בלי הכפלה ועם הכפלה",
    "date": "2026-12-28"
   },
@@ -4216,6 +4301,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחזיק שק מטבעות ומתלבט בין דגם של בית שקשור למשקולת משכנתה לבין עציץ שכתוב עליו השקעה, ואבא מחזיק מאזניים",
    "date": "2026-12-28"
   },
@@ -4292,6 +4378,7 @@
    "sourcesChecked": "2026-12-24",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ושני בניו ממיינים מטבעות לחמש קעריות: דיור, אוכל, ילדים, תחבורה וצדקה",
    "date": "2026-12-28"
   },
@@ -4393,6 +4480,7 @@
    "sourcesChecked": "2026-12-27",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "בחצר עומד טיל עץ שכתוב עליו 31.12, הבן מוכן ליד הידית, ואבא עובר על רשימה של בדיקת סוף שנה",
    "date": "2026-12-28"
   },
@@ -4455,6 +4543,7 @@
    "sourcesChecked": "2026-12-19",
    "sourcesNote": "ההנחות של המחשבון לא אושרו מול שומה של רשות המסים.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מחזיק שובר זהב של נקודת זיכוי שכתוב עליו בתוקף עד 31.12, ופינה שלו כבר נעלמת. אבא מצביע על התאריך",
    "date": "2026-12-28"
   },
@@ -4524,6 +4613,7 @@
    "sourcesChecked": "2026-12-19",
    "sourcesNote": "הדוגמה חושבה במחשבון של נעם קלזן, ב-25.12.2026. ההנחות שלו לא אושרו מול שומה של רשות המסים.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן קופץ בין ארבע אבנים בנחל: סופרים, כופלים ב-4, מוכרים ומגישים דוח, ואבא מחכה לו ליד תיבה שכתוב עליה המס חוזר",
    "date": "2026-12-28"
   },
@@ -4581,6 +4671,7 @@
    "sourcesChecked": "2026-12-19",
    "sourcesNote": "ההנחות של המחשבון לא אושרו מול שומה של רשות המסים.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מכניס תלוש למכונת עץ שכתוב עליה מחשבון, ואבא מסובב ידית ומקבל פתק: כמה למכור",
    "date": "2026-12-28"
   },
@@ -4666,6 +4757,7 @@
    "sourcesChecked": "2026-12-25",
    "sourcesNote": "",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן מנסה לקפוץ לראש הסולם של בית עץ, ואבא מראה לו את השלב הראשון, שכתוב עליו מינוס",
    "date": "2026-12-28"
   },
@@ -4731,6 +4823,7 @@
    "sourcesChecked": "2026-12-25",
    "sourcesNote": "הסכומים חושבו במחשבון של נעם קלזן: 7% בשנה, עלות של 0.3% בשנה, מס של 25% על הרווח הריאלי ואינפלציה של 2%.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "הבן הקטן מזיז ידית ברכבת צעצוע ומפנה קרון שכתוב עליו קצבת ילדים לתחנה שכתוב עליה חתונה, ב-21 לחודש",
    "date": "2026-12-28"
   },
@@ -4809,6 +4902,7 @@
    "sourcesChecked": "2026-12-25",
    "sourcesNote": "השיטות מובאות מהמקורות שלמעלה. הרשימות משתנות, ולכן מאמתים מול גוף ההשגחה.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "אבא ובנו מאירים בפנס לתוך ארון שכתוב עליו הפנסיה שלי ובודקים שלוש תיבות: איגרות חוב, מניות והלוואות",
    "date": "2026-12-28"
   },
@@ -4870,6 +4964,7 @@
    "sourcesChecked": "2026-12-25",
    "sourcesNote": "השיטות מובאות מהמקורות שלמעלה. הרשימות משתנות, ולכן מאמתים מול גוף ההשגחה.",
    "image": null,
+   "imageSmall": null,
    "imageAlt": "חמש חותמות עץ שונות עומדות מעל הכיתוב מי משגיח, הבן הקטן מתלבט, ואבא מראה לו מחברת שכתוב עליה: שואלים את הרב",
    "date": "2026-12-28"
   }
